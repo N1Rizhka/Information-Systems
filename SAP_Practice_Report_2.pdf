@@ -117,7 +117,7 @@ endstream
 endobj
 
 22 0 obj
-<</Type/Page/Contents 34 0 R/MediaBox[0 0 595.2756 841.8898]/Parent 27 0 R/Resources<</Font 1 0 R/ProcSet[/PDF/Text/ImageB/ImageC/ImageI]/XObject<</FormXob.1d9cd88af3cef066cfa2f5e20d410bf2 21 0 R>>>>/Rotate 0/Trans<<>>>>
+<</Type/Page/Contents[47 0 R 48 0 R]/MediaBox[0 0 595.2756 841.8898]/Parent 27 0 R/Resources<</Font<</F1 2 0 R/F3 7 0 R/F2 3 0 R>>/XObject<</Im1 21 0 R>>>>/Rotate 0/Trans<<>>/Annots[]>>
 endobj
 
 23 0 obj
@@ -233,8 +233,45 @@ endobj
 <</Type/Page/Contents 36 0 R/Resources<</Font 37 0 R/ProcSet[/PDF/Text/ImageB/ImageC/ImageI]/XObject<</FormXob.5ca3bc199f19d73692fa23e8f54f9df5 41 0 R>>>>/MediaBox[0 0 595.2756 841.8898]/Rotate 0/Parent 27 0 R>>
 endobj
 
+43 0 obj
+<</Type/Annot/Subtype/Redact/P 22 0 R/F 4/Rect[61.586397 115.31464 533.68899 125.875858]/IC[1 1 1]/AP<</N 44 0 R>>/NM(fitz-A0)>>
+endobj
+
+44 0 obj
+<</Type/XObject/Subtype/Form/BBox[61.586397 115.31464 533.68899 125.875858]/Matrix[1 0 0 1 0 0]/Length 79/Filter/FlateDecode>>
+stream
+x⁄3T0 ¬ w.3#=S3cKsCC3=cC3Ö\.Sc#=3KK$—dQ#=sSS†0í»¬ÿÕ hìë„∞/ m©*=
+endstream
+endobj
+
+45 0 obj
+<</Type/Annot/Subtype/Redact/P 22 0 R/F 4/Rect[199.0107 105.31464 396.2648 115.875858]/IC[1 1 1]/AP<</N 46 0 R>>/NM(fitz-A1)>>
+endobj
+
+46 0 obj
+<</Type/XObject/Subtype/Form/BBox[199.0107 105.31464 396.2648 115.875858]/Matrix[1 0 0 1 0 0]/Length 77/Filter/FlateDecode>>
+stream
+x⁄3T0 ¬ w.#=CsC3=cC3Ö\.cKS=#3$¡$AC=sSS†(B?≤(VXÖ›T$•ÿ≠
+ ©F'ú
+endstream
+endobj
+
+47 0 obj
+<</Length 5743>>
+stream
+q q .290196 .333333 .407843 rg BT/F1 7.5 Tf 218.5015 27.36 TD (SAP S/4HANA GBI Practice Report 2  |  Page 7)Tj ET .796078 .835294 .878431 RG 46.8 37.44 m 548.4756 37.44 l S Q q 250.0328 0 0 147.6 172.6214 646.5298 cm /Im1 Do Q q Q q 1 0 0 1 52.8 635.0298 cm .290196 .333333 .407843 rg BT/F3 7.8 Tf 75.7806 2.2 TD (Figure WM-2. Stock overview for DXTR1212 across plants \(example: HD00 120 EA, MI00 95 EA\).)Tj ET Q q Q q 1 0 0 1 58.2378 597.6298 cm .929412 .94902 .968627 rg 0 32.4 478.8 -32.4 re f* q 1 0 0 1 7 5 cm .176471 .215686 .282353 rg BT .440189 Tw/F2 8.6 Tf 0 13.8 TD (Note from practice:)Tj/F1 8.6 Tf ( In WM I wrote transfer order numbers during the exercises. That made this section easier than SD,)Tj 0 Tw 0 -11.2 TD (MM, and PP, where I had to search old documents later by *212, material number, or user LEARN-212.)Tj ET Q q 0 0 0 rg Q q .796078 .835294 .878431 RG 1 J 1 j .5 w 0 32.4 m 478.8 32.4 l S 0 0 m 478.8 0 l S 0 0 m 0 32.4 l S 478.8 0 m 478.8 32.4 l S 0 0 0 rg Q 0 0 0 rg Q q Q q 1 0 0 1 52.8 575.6298 cm .101961 .211765 .364706 rg BT/F2 12.5 Tf 0 2.5 TD (7. Human Capital Management \(HCM\))Tj ET Q q Q q 1 0 0 1 52.8 522.4298 cm 0 0 0 rg BT .421094 Tw/F1 9.4 Tf 0 39.8 TD <54686520726571756972656d656e747320616c736f206c6973742048434d20616e642061736b20666f72206120706572736f6e6e656c206e756d62657220706c75732074776f2073637265656e732e20496e20507261637469636573203196352070726f766964656420666f722074686973>Tj 1.103447 Tw 0 -12.299999 TD (course, I received only SD, MM, PP, FI, and WM materials. There was no HCM case study in the repository, so I)Tj .154655 Tw 0 -12.3 TD (cannot include a personnel number or HCM screenshots in this submission. If HCM is assigned later, this section can)Tj 0 Tw T* (be completed without changing the rest of the report structure.)Tj ET Q q Q q 1 0 0 1 52.8 500.4298 cm .101961 .211765 .364706 rg BT/F2 12.5 Tf 0 2.5 TD (8. Conclusion)Tj ET Q q Q q 1 0 0 1 52.8 482.4298 cm .172549 .321569 .509804 rg BT/F2 10.5 Tf 0 2.5 TD (8.1 Process integration / core idea)Tj ET Q q Q q 1 0 0 1 52.8 431.2298 cm 0 0 0 rg BT 1.355157 Tw/F1 9.4 Tf 0 39.8 TD (The main idea of these practices is integration. A sales order in SD needs available stock. Stock can come from)Tj 2.802099 Tw 0 -12.299999 TD (production \(PP\), purchasing \(MM\), or warehouse transfers \(WM\). Important logistics events create accounting)Tj -.076611 Tw 0 -12.3 TD (documents in FI. Because of this, the company can follow one business chain in one system instead of using separate)Tj 0 Tw T* (tools that do not talk to each other.)Tj ET Q q Q q 1 0 0 1 52.8 390.3298 cm 0 0 0 rg BT .191952 Tw/F1 9.4 Tf 0 27.5 TD (In my account, this idea is visible in concrete numbers: sales order )Tj/F2 9.4 Tf (43)Tj/F1 9.4 Tf (, purchase order )Tj/F2 9.4 Tf (4500000022)Tj/F1 9.4 Tf (, production order)Tj .365261 Tw/F2 9.4 Tf 0 -12.3 TD (1000024)Tj/F1 9.4 Tf (, FI documents )Tj/F2 9.4 Tf (100000117)Tj/F1 9.4 Tf ( and )Tj/F2 9.4 Tf (1900000029)Tj/F1 9.4 Tf (, and WM transfer orders )Tj/F2 9.4 Tf (0000004162)Tj/F1 9.4 Tf ( and )Tj/F2 9.4 Tf (0000004184)Tj/F1 9.4 Tf (. These)Tj 0 Tw T* (numbers are not isolated. They are points on connected processes.)Tj ET Q q Q q 1 0 0 1 52.8 372.3298 cm .172549 .321569 .509804 rg BT/F2 10.5 Tf 0 2.5 TD (8.2 Advantages)Tj ET Q q Q q 1 0 0 1 52.8 321.1298 cm 0 0 0 rg BT -.023413 Tw/F1 9.4 Tf 0 39.8 TD (One advantage is real-time visibility. After posting, I can immediately check stock, order status, and account balances.)Tj .430137 Tw 0 -12.299999 TD (Another advantage is less double work: one goods movement can update inventory and accounting together. A third)Tj 1.17583 Tw 0 -12.3 TD (advantage is transparency. Document flow, purchase order history, production order status, and supplier balances)Tj 0 Tw T* (help me explain what happened and when it happened.)Tj ET Q q Q q 1 0 0 1 52.8 303.1298 cm .172549 .321569 .509804 rg BT/F2 10.5 Tf 0 2.5 TD (8.3 Difficulties, mistakes, and suggestions)Tj ET Q q Q q 1 0 0 1 52.8 264.2298 cm 0 0 0 rg BT .852717 Tw/F1 9.4 Tf 0 27.5 TD (A common difficulty is forgetting that ### = 212 in materials, accounts, and bins. Another difficulty is organizational)Tj 1.02655 Tw 0 -12.3 TD (units: Miami MI00 for SD shipping, Dallas DL00 for PP, and San Diego SD00 / warehouse 100 for WM. Using the)Tj 0 Tw T* (wrong plant or warehouse creates confusion quickly and can make search results look empty.)Tj ET Q q Q q 1 0 0 1 52.8 211.0298 cm 0 0 0 rg BT 2.587599 Tw/F1 9.4 Tf 0 39.8 TD (A practical mistake I made while collecting screenshots was opening the wrong vendor in Supplier Balances.)Tj .359888 Tw 0 -12.299999 TD (Mid-West Supply is correct for MM purchasing. Cardinal Properties is correct for FI rent. The screen can look correct)Tj 1.285266 Tw 0 -12.3 TD (even when the business context is wrong. My suggestion for future practice is simple: after every Save, write the)Tj 0 Tw T* (document number, the posting date, and a short label \(SD / MM / PP / FI / WM\).)Tj ET Q q Q q 1 0 0 1 52.8 193.0298 cm .172549 .321569 .509804 rg BT/F2 10.5 Tf 0 2.5 TD (8.4 Final remark)Tj ET Q q Q q 1 0 0 1 52.8 141.8298 cm 0 0 0 rg BT .254863 Tw/F1 9.4 Tf 0 39.8 TD (Overall, the GBI practices helped me understand ERP in a concrete and practical way. The system is large, but each)Tj .447315 Tw 0 -12.299999 TD (module follows a clear process. When I follow the steps carefully and keep document numbers, I can explain the full)Tj .529799 Tw 0 -12.3 TD (chain from sales, purchasing, production, and warehousing to accounting. This report is the evidence of that work in)Tj 0 Tw T* (my account learn-212.)Tj ET Q q Q q Q q 1 0 0 1 52.8 129.3298 cm .796078 .835294 .878431 RG 1 J .5 w 0 0 m 489.6756 0 l S Q q Q q .290196 .333333 .407843 rg Q q Q Q
+endstream
+endobj
+
+48 0 obj
+<</Length 87/Filter/FlateDecode>>
+stream
+x⁄çå±Ä0˚ü¬Xyc'§•°Ü¥…˛Aà]s≈È–ê©1g2t¢Ûb d1ìF¶ôÙ(˚*ØÙSl@k’ƒTFˇ=XãZ8-n‰:E
+endstream
+endobj
+
 xref
-0 43
+0 49
 0000000000 65535 f 
 0000000042 00000 n 
 0000000100 00000 n 
@@ -258,29 +295,35 @@ xref
 0000695585 00000 n 
 0000695871 00000 n 
 0000892761 00000 n 
-0000892999 00000 n 
-0001058978 00000 n 
-0001059216 00000 n 
-0001059264 00000 n 
-0001059546 00000 n 
-0001059647 00000 n 
-0001060669 00000 n 
-0001064768 00000 n 
-0001067077 00000 n 
-0001069794 00000 n 
-0001072462 00000 n 
-0001075281 00000 n 
-0001078593 00000 n 
-0001079114 00000 n 
-0001080997 00000 n 
-0001081049 00000 n 
-0001081147 00000 n 
-0001081250 00000 n 
-0001081356 00000 n 
-0001550931 00000 n 
+0000892964 00000 n 
+0001058943 00000 n 
+0001059181 00000 n 
+0001059229 00000 n 
+0001059511 00000 n 
+0001059612 00000 n 
+0001060634 00000 n 
+0001064733 00000 n 
+0001067042 00000 n 
+0001069759 00000 n 
+0001072427 00000 n 
+0001075246 00000 n 
+0001078558 00000 n 
+0001079079 00000 n 
+0001080962 00000 n 
+0001081014 00000 n 
+0001081112 00000 n 
+0001081215 00000 n 
+0001081321 00000 n 
+0001550896 00000 n 
+0001551125 00000 n 
+0001551271 00000 n 
+0001551512 00000 n 
+0001551656 00000 n 
+0001551893 00000 n 
+0001557688 00000 n 
 
 trailer
-<</Size 43/Info 26 0 R/Root 25 0 R/ID[<539E8A9F99FFC49813316E9468E2C1DC><41AEDAF65D1E09745EBA812E48F32C1A>]>>
+<</Size 49/Info 26 0 R/Root 25 0 R/ID[<539E8A9F99FFC49813316E9468E2C1DC><6BB7FE0178F90548D1F62273E806F108>]>>
 startxref
-1551160
+1557844
 %%EOF
